@@ -1,4 +1,4 @@
-# healthyWear
+# Signal-Acquisition-App (HealthyWear)
 
 
 ## Introduction
